@@ -12,12 +12,18 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.example.soskhancap.R;
 import com.example.soskhancap.data.AuthManager;
+import com.example.soskhancap.data.SosDbHelper;
+import com.example.soskhancap.model.ContactItem;
 import com.example.soskhancap.util.InsetHelper;
+
+import java.util.ArrayList;
 
 public class MainActivity extends AppCompatActivity {
 
     private AuthManager authManager;
+    private SosDbHelper dbHelper;
     private TextView tvUserEmail;
+    private TextView tvStatus;
     private ImageButton btnLogout;
     private LinearLayout btnSos;
     private LinearLayout cardContacts;
@@ -38,13 +44,22 @@ public class MainActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
         InsetHelper.applySystemBarPadding(findViewById(R.id.rootMain));
 
+        dbHelper = new SosDbHelper(this);
         bindViews();
         bindEvents();
         tvUserEmail.setText(authManager.getCurrentEmail());
     }
 
+    @Override
+    protected void onResume() {
+        super.onResume();
+        // Cập nhật lại trạng thái người thân mỗi khi quay về từ ContactsActivity
+        refreshContactStatus();
+    }
+
     private void bindViews() {
         tvUserEmail = findViewById(R.id.tvUserEmail);
+        tvStatus = findViewById(R.id.tvStatus);
         btnLogout = findViewById(R.id.btnLogout);
         btnSos = findViewById(R.id.btnSos);
         cardContacts = findViewById(R.id.cardContacts);
@@ -69,6 +84,16 @@ public class MainActivity extends AppCompatActivity {
                 startActivity(new Intent(MainActivity.this, SettingsActivity.class)));
 
         btnLogout.setOnClickListener(v -> confirmLogout());
+    }
+
+    private void refreshContactStatus() {
+        ArrayList<ContactItem> contacts = dbHelper.getAllContacts();
+        if (contacts.isEmpty()) {
+            tvStatus.setText("Chưa chọn người thân · Bấm Danh bạ để thêm");
+        } else {
+            ContactItem primary = contacts.get(0);
+            tvStatus.setText("Sẵn sàng · " + contacts.size() + "/2 người thân (Chính: " + primary.getName() + ")");
+        }
     }
 
     private void confirmLogout() {
