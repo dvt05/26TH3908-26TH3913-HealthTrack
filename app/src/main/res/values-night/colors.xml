@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sos_red">#FFEF4444</color>
+    <color name="sos_red_dark">#FFB91C1C</color>
+    <color name="sos_red_light">#FFF87171</color>
+    <color name="sos_red_soft">#FF3B1519</color>
+    <color name="sos_ring_outer">#33EF4444</color>
+
+    <color name="surface_bg">#FF0D1117</color>
+    <color name="card_bg">#FF161B22</color>
+    <color name="input_bg">#FF1F2733</color>
+    <color name="border_color">#FF2B3545</color>
+
+    <color name="text_primary">#FFF1F5F9</color>
+    <color name="text_secondary">#FF94A3B8</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="status_green">#FF34D399</color>
+    <color name="status_green_soft">#FF0D2F26</color>
+    <color name="accent_blue">#FF60A5FA</color>
+    <color name="accent_blue_soft">#FF152544</color>
+    <color name="accent_amber">#FFFBBF24</color>
+    <color name="accent_amber_soft">#FF3A280D</color>
+</resources>

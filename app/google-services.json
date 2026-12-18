@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "275303780349",
+    "project_id": "soskhancap-26th3908",
+    "storage_bucket": "soskhancap-26th3908.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:275303780349:android:82627bd7c2f357161bd394",
+        "android_client_info": {
+          "package_name": "com.example.soskhancap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHRvvr-ppxn7XeaOg3dsRdhcIA2k56Rx8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

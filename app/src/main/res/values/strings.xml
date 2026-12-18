@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">SOS Khẩn Cấp</string>
+    <string name="login_subtitle">Bảo vệ nhanh và kết nối người thân chỉ với một chạm</string>
+    <string name="tab_login">Đăng nhập</string>
+    <string name="tab_register">Đăng ký</string>
+    <string name="hint_email">Email của bạn</string>
+    <string name="hint_password">Mật khẩu (tối thiểu 6 ký tự)</string>
+    <string name="hint_confirm_password">Nhập lại mật khẩu</string>
+    <string name="btn_login">Đăng nhập</string>
+    <string name="btn_register">Tạo tài khoản</string>
+    <string name="sos_label">SOS</string>
+    <string name="sos_sub_label">NHẤN ĐỂ KÊU CỨU</string>
+    <string name="nav_contacts">Danh bạ</string>
+    <string name="nav_history">Lịch sử</string>
+    <string name="nav_settings">Cài đặt</string>
+    <string name="title_contacts">Người thân khẩn cấp</string>
+    <string name="title_history">Lịch sử SOS</string>
+    <string name="title_settings">Cài đặt hệ thống</string>
+</resources>
